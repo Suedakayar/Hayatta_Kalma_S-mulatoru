@@ -1,4 +1,4 @@
-# Hayatta_Kalma_S-mulatoru
+//Hayatta_Kalma_S-mulatoru
 #include <stdio.h>
 #include <stdlib.h>
 #include <time.h>
