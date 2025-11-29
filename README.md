@@ -1,0 +1,1 @@
+# Hayatta_Kalma_S-mulatoru
