@@ -176,7 +176,7 @@ int main() {
                     printf("Sifreyi Giriniz: ");
                     scanf(" %c", &girilen_sifre);
 
-                    if (girilen_sifre != '5') {
+                    if (girilen_sifre != '3') {
                         printf("! YANLIS SIFRE. Kapi acilmadi. Tekrar dene!\n");
                     }
 
